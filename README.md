@@ -1,6 +1,6 @@
 HELP TRANSLATE FOR THE ANIMALS!
 
-Translate the subtitles below into your language (keep the numbers and timestamps, they're for YouTube CC)
+Translate the subtitles below into your language with natural flow(keep the numbers and timestamps, they're for YouTube CC)
 Post your translation either as a comment here https://gist.github.com/vegantranslation123/5873125284d0775c35a45e4d6a1db1e8
 or paste it to https://rentry.co/ , 
 send me the link to the rentry at VeganSocials@proton.me (don't want to use your primary email? make a proton one. https://proton.me)
